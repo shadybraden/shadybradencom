@@ -6,6 +6,16 @@ TocOpen: false
 
 These are all photos taken by me and shot (mostly) with a [Canon SL2](https://www.usa.canon.com/support/p/eos-rebel-sl2) + [100-400mm lense](https://www.usa.canon.com/support/p/ef-100-400mm-f-4-5-5-6l-is-usm)
 
+# 2026-12-10
+
+## 20261210-AE0571-86-0020
+
+https://globe.adsbexchange.com/?icao=AE0571 | Lockheed C-5M Super Galaxy
+
+![image](/aircraft/20261210-AE0571-86-0020.jpg)
+
+---
+
 # 2026-09-21
 
 ## 20260921-A022E5-N108EW
